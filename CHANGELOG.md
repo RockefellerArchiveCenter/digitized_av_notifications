@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.3](https://github.com/RockefellerArchiveCenter/digitized_av_notifications/compare/v1.0.2...v1.0.3) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([0d30192](https://github.com/RockefellerArchiveCenter/digitized_av_notifications/commit/0d301921a1981994293f4f1f580c41f92bc41b94))
+* **deps:** Scheduled dependency updates ([e56fb36](https://github.com/RockefellerArchiveCenter/digitized_av_notifications/commit/e56fb3645a60813e6076a5fadeb67ade1b493e71))
+
 ## [1.0.2](https://github.com/RockefellerArchiveCenter/digitized_av_notifications/compare/v1.0.1...v1.0.2) (2026-11-02)
 
 
